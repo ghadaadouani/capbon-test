@@ -1,0 +1,67 @@
+[
+  {
+    "id": 1,
+    "title_en": "Orange Blossom Festival",
+    "title_fr": "Festival des Fleurs d'Oranger",
+    "description_en": "A celebration of Nabeul's iconic orange blossom (Neroli) with live distillation workshops.",
+    "description_fr": "Une célébration de l'emblématique fleur d'oranger de Nabeul avec des ateliers de distillation.",
+    "location": "Nabeul",
+    "start_date": "2026-04-15",
+    "end_date": "2026-04-18",
+    "cover_url": "https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?auto=format&fit=crop&q=80&w=800",
+    "category": "gastronomy",
+    "is_published": true
+  },
+  {
+    "id": 2,
+    "title_en": "Harissa Festival",
+    "title_fr": "Festival de l'Harissa",
+    "description_en": "The ultimate gathering for chili lovers, featuring the world-famous Harissa of Nabeul.",
+    "description_fr": "Le rassemblement ultime pour les amateurs de piment, mettant en vedette l'Harissa de Nabeul.",
+    "location": "Nabeul",
+    "start_date": "2026-10-10",
+    "end_date": "2026-10-12",
+    "cover_url": "https://images.unsplash.com/photo-1590494056263-d8c5478417c8?auto=format&fit=crop&q=80&w=800",
+    "category": "gastronomy",
+    "is_published": true
+  },
+  {
+    "id": 3,
+    "title_en": "Hammamet International Festival",
+    "title_fr": "Festival International de Hammamet",
+    "description_en": "An annual multidisciplinary arts festival held in Hammamet's open-air theater.",
+    "description_fr": "Un festival annuel des arts multidisciplinaires tenu dans le théâtre de plein air de Hammamet.",
+    "location": "Hammamet",
+    "start_date": "2026-07-20",
+    "end_date": "2026-08-30",
+    "cover_url": "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?auto=format&fit=crop&q=80&w=800",
+    "category": "culture",
+    "is_published": true
+  },
+  {
+    "id": 4,
+    "title_en": "Grape Festival",
+    "title_fr": "Festival de la Vigne",
+    "description_en": "A celebration of the harvest in Grombalia, the wine capital of Cap Bon.",
+    "description_fr": "Une célébration de la vendange à Grombalia, la capitale du vin du Cap Bon.",
+    "location": "Grombalia",
+    "start_date": "2026-08-15",
+    "end_date": "2026-08-20",
+    "cover_url": "https://images.unsplash.com/photo-1594917418296-1c2069ed0cb1?auto=format&fit=crop&q=80&w=800",
+    "category": "gastronomy",
+    "is_published": true
+  },
+  {
+    "id": 5,
+    "title_en": "Pepper Festival",
+    "title_fr": "Festival du Piment",
+    "description_en": "Menzel Horr's annual tribute to the local pepper varieties and sun-drying traditions.",
+    "description_fr": "Hommage annuel de Menzel Horr aux variétés de piment locales et aux traditions de séchage au soleil.",
+    "location": "Menzel Horr",
+    "start_date": "2026-08-25",
+    "end_date": "2026-08-28",
+    "cover_url": "https://images.unsplash.com/photo-1589531610484-98ae0327f27e?auto=format&fit=crop&q=80&w=800",
+    "category": "gastronomy",
+    "is_published": true
+  }
+]

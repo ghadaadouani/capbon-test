@@ -49,7 +49,7 @@ const FAQ = ({ data }: { data?: any }) => {
           transition={{ duration: 0.8 }}
         >
           <div className="eyebrow justify-center"><span>{label}</span></div>
-          <h2 className="text-dark">{title}</h2>
+          <h2 className="text-dark">Everything about the project</h2>
         </motion.div>
         <div className="max-w-[800px] mx-auto">
           {faqs.map((faq: any, i: number) => (

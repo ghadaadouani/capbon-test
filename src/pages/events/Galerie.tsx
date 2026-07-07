@@ -61,7 +61,8 @@ const Galerie = () => {
               {t('nav.media')}
             </span>
             <h1 className="text-white text-5xl md:text-7xl font-serif italic mb-4 leading-tight">
-              {dynamicContent ? (language === 'fr' ? dynamicContent.title_fr : dynamicContent.title_en) : t('nav.gallery')}
+              Gallery
+
             </h1>
           </motion.div>
         </div>

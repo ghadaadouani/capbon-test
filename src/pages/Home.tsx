@@ -42,7 +42,7 @@ const Hero = ({ data }: { data?: any }) => {
     },
     en: {
       title: "The Lost Art of Terroir",
-      desc: "A 48-hour sensory immersion between sea and land, at the heart of Cap Bon's millennial traditions. An experience limited to twelve flavor artisans.",
+      desc: "Where Continents Meet at the Table.",
       cta: "Register for the Experience"
     }
   };
@@ -163,18 +163,18 @@ const ShakshoukaPeninsula = ({ data }: { data?: any }) => {
             viewport={{ once: true }}
             transition={{ duration: 1, ease: [0.22, 1, 0.36, 1] }}
           >
-            <div className="eyebrow"><span dangerouslySetInnerHTML={{ __html: t.label }} /></div>
+            <div className="eyebrow"><span dangerouslySetInnerHTML={{ __html: t.label }} /><span>Cap Bon — The Shakshouka Peninsulas</span></div>
             <div className="space-y-4">
-                <h2 className="text-3xl md:text-5xl lg:text-6xl mb-4 text-brand-deep break-words overflow-hidden" dangerouslySetInnerHTML={{ __html: t.title }} />
-                <h3 className="text-lg md:text-xl font-serif italic text-brand-red mb-6" dangerouslySetInnerHTML={{ __html: t.subtitle }} />
+                <h2 className="text-3xl md:text-5xl lg:text-6xl mb-4 text-brand-deep break-words overflow-hidden">Where Continents Meet at the Table</h2>
+                <h3 className="text-lg md:text-xl font-serif italic text-brand-red mb-6">Where Continents Meet at the Table</h3>
             </div>
             <div className="space-y-4 text-brand-deep text-base leading-relaxed mb-8 max-w-[550px] break-words overflow-hidden">
-              <div className="mb-4" dangerouslySetInnerHTML={{ __html: t.p1 }} />
-              <div className="mb-4" dangerouslySetInnerHTML={{ __html: t.p2 }} />
+              <div className="mb-4">At the northeastern edge of Tunisia, where the Mediterranean opens into three horizons, lies Cap Bon—a peninsula shaped by centuries of exchange. For over three thousand years, Phoenicians, Romans, Arab civilizations, Andalusians, and Italians each brought ingredients and traditions, blending into a rich culinary identity known as the Shakshouka Peninsula.</div>
+              <div className="mb-4">Beyond its history, Cap Bon lives through daily traditions: fishermen at dawn, couscous steaming in clay pots, peppers drying for harissa, and olive oil pressed as it has been for generations. Its candidacy for World Region of Gastronomy 2028 invites visitors not just to observe, but to experience and share this living culture.</div>
             </div>
             <div className="flex flex-nowrap gap-4">
-              <Link to="/la-region/a-propos" className="btn btn-primary">{t.cta1}</Link>
-              <Link to="/la-region/projet-candidature" className="btn btn-outline">{t.cta2}</Link>
+              <Link to="/la-region/a-propos" className="btn btn-primary">Discover the Peninsula</Link>
+              <Link to="/la-region/projet-candidature" className="btn btn-outline">Explore Cap Bon 2028</Link>
             </div>
           </motion.div>
           
@@ -368,7 +368,7 @@ const RedGoldFragrance = ({ data }: RedGoldFragranceProps) => {
     },
     en: {
       label: "The Cardinal Flavors",
-      title: "Red Gold and Liquid Fragrance",
+      title: "Discover the Authentic Activities of Cap Bon",
       subtitle: "Harissa, Olive Oil, and Citrus Blossoms",
       quote: "\"The gastronomy of Cap Bon begins with its land.\"",
       oliveTitle: "Olive Oil",
@@ -557,7 +557,7 @@ const PartnersInPurpose = ({ data }: { data?: any }) => {
           transition={{ duration: 0.8 }}
         >
           <div className="eyebrow justify-center"><span className="text-brand-sage">{label}</span></div>
-          <h2 className="text-3xl md:text-5xl lg:text-6xl mb-4 text-white">{title}</h2>
+          <h2 className="text-3xl md:text-5xl lg:text-6xl mb-4 text-white">Partners in Purpose</h2>
           <h3 className="text-lg md:text-xl font-serif italic text-white/50 mb-6">{subtitle}</h3>
           <p className="text-white/40 text-base max-w-[700px] mx-auto leading-relaxed">
             {intro}
@@ -587,8 +587,8 @@ const PartnersInPurpose = ({ data }: { data?: any }) => {
         <div className="mt-16 text-center">
           <p className="text-white/30 italic text-sm mb-8">{closing}</p>
           <div className="flex flex-nowrap justify-center gap-4">
-            <Link to="/la-region/partners" className="btn btn-primary !bg-white !text-brand-deep hover:!bg-brand-sage hover:!text-white">{cta1}</Link>
-            <Link to="/contact" className="btn btn-outline !border-white !text-white hover:!bg-white hover:!text-brand-deep">{cta2}</Link>
+            <Link to="/la-region/partners" className="btn btn-primary !bg-white !text-brand-deep hover:!bg-brand-sage hover:!text-white">Meet our partners</Link>
+            <Link to="/contact" className="btn btn-outline !border-white !text-white hover:!bg-white hover:!text-brand-deep">Join our partners</Link>
           </div>
         </div>
       </div>
@@ -629,10 +629,10 @@ const Manifesto = ({ data }: ManifestoProps) => {
       verse6: ""
     },
     en: {
-      manifesto: "Red Gold and Liquid Fragrance",
-      verse1: "Harissa, Olive Oil, and Citrus Blossoms",
-      verse2: "Across the peninsula’s hills and plains, olive groves stretch toward the sea, producing oils that have nourished Mediterranean kitchens for nearly three millennia. In late summer, fields of chili peppers ripen under the sun before being transformed into harissa—the bold red paste that has become Tunisia’s most celebrated culinary export.",
-      verse3: "This is not just a candidacy. It is a movement. A promise. A future where every visit nourishes the land and those who cultivate it.",
+      manifesto: "Discover the Authentic Activities of Cap Bon",
+      verse1: "Discover the Authentic Activities of Cap Bon",
+      verse2: "Discover the authentic charm of Cap Bon through its rich cultural traditions and hands-on local activities. The region is especially famous for its pottery craftsmanship, where visitors can explore traditional workshops and watch artisans shape and paint handmade ceramics using techniques passed down through generations. Cities like Nabeul are renowned for colorful pottery, mosaics, and local handicrafts.",
+      verse3: "Beyond pottery, Cap Bon offers a variety of immersive experiences",
       verse4: "",
       verse5: "",
       verse6: ""
@@ -757,7 +757,7 @@ const Products = ({ data }: { data?: any }) => {
           transition={{ duration: 0.8 }}
         >
           <div className="eyebrow"><span>{label}</span></div>
-          <h2 className="text-3xl md:text-5xl text-brand-deep">{title}</h2>
+          <h2 className="text-3xl md:text-5xl text-brand-deep">Treasures of the Terroir</h2>
         </motion.div>
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
           {products.map((p, i) => {
@@ -776,13 +776,13 @@ const Products = ({ data }: { data?: any }) => {
               transition={{ duration: 0.8, delay: i * 0.1 }}
             >
               <div className="relative h-[300px] md:h-[340px] bg-brand-sage/5 rounded-md overflow-hidden">
-                <div className="absolute top-4 left-4 bg-white/90 backdrop-blur-sm text-brand-deep font-sans text-[10px] font-bold tracking-widest uppercase px-3 py-1.5 z-10 rounded shadow-sm">{productBadge}</div>
+                <div className="absolute top-4 left-4 bg-white/90 backdrop-blur-sm text-brand-deep font-sans text-[10px] font-bold tracking-widest uppercase px-3 py-1.5 z-10 rounded shadow-sm">Nabeul</div>
                 <img src={productImage} alt={productTitle} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" referrerPolicy="no-referrer" />
               </div>
               <div className="pt-6">
                 <div className="font-sans text-[10px] font-bold tracking-[0.2em] uppercase text-brand-sage mb-2">{productSubtitle}</div>
-                <h3 className="text-brand-deep text-xl md:text-2xl mb-2 font-serif italic">{productTitle}</h3>
-                <p className="text-brand-deep/60 text-sm leading-relaxed">{productDesc}</p>
+                <h3 className="text-brand-deep text-xl md:text-2xl mb-2 font-serif italic"><h3 class="text-brand-deep text-xl md:text-2xl mb-2 font-serif italic">Mrouzia from Nabeul</h3></h3>
+                <p className="text-brand-deep/60 text-sm leading-relaxed">A rich, slow-cooked sweet-and-savory stew with meat, raisins, honey, and warm spices — a festive dish unique to Nabeul.</p>
               </div>
             </motion.div>
           )})}
@@ -957,7 +957,7 @@ const Gallery = ({ data }: { data?: any }) => {
           transition={{ duration: 0.8 }}
         >
           <div className="eyebrow"><span>{label}</span></div>
-          <h2 className="text-3xl md:text-5xl text-brand-deep">{title}</h2>
+          <h2 className="text-3xl md:text-5xl text-brand-deep">Gallery of Life</h2>
         </motion.div>
       </div>
 

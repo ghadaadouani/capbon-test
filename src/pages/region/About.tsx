@@ -39,11 +39,11 @@ const About = () => {
             <span className="inline-block text-brand-sage text-xs font-bold uppercase tracking-[0.3em] mb-6">
               {t('nav.region')}
             </span>
-            <h1 className="text-white text-5xl md:text-7xl font-serif italic mb-6 leading-tight" dangerouslySetInnerHTML={{ __html: fields.title }} />
+            <h1 className="text-white text-5xl md:text-7xl font-serif italic mb-6 leading-tight">The Living Palimpsest: The Shakshouka Peninsula</h1>
             
             <div className="flex flex-col gap-2 mb-10">
-              <span className="text-brand-sage text-sm font-bold uppercase tracking-[0.2em]" dangerouslySetInnerHTML={{ __html: fields.subtitle1 }} />
-              <span className="text-brand-red text-sm font-bold uppercase tracking-[0.2em]" dangerouslySetInnerHTML={{ __html: fields.subtitle2 }} />
+              <span className="text-brand-sage text-sm font-bold uppercase tracking-[0.2em]">3,000 Years of Shared Mediterranean History</span>
+              <span className="text-brand-red text-sm font-bold uppercase tracking-[0.2em]">The "Emerald Crown" of Tunisia</span>
             </div>
 
             <div className="text-white/70 text-lg md:text-xl font-sans leading-relaxed italic" dangerouslySetInnerHTML={{ __html: fields.body1 }} />
@@ -61,7 +61,10 @@ const About = () => {
             transition={{ duration: 0.8 }}
             className="text-brand-deep/80 text-lg md:text-xl leading-relaxed font-sans relative z-10 overflow-hidden min-w-0"
           >
-            <div className="mb-12 break-words" dangerouslySetInnerHTML={{ __html: fields.body2 }} />
+            <div className="mb-12 break-words"><p>Cap Bon is not just a geographical peninsula; it is an onomatopoeia. Like the rhythmic shak-shak of the pan preparing our iconic Shakshouka, our identity is a harmonious blend where diverse cultures meet.</p>
+            <p>Located a mere 140 kilometers from Sicily, our land is a living palimpsest.</p>
+            <p>From the purely Punic ruins of Kerkouane to the ancient viticulture precepts of the Roman agronomist Magon, every civilization—Arab, Andalusian, Italian—has left its mark without erasing the previous one.</p>
+            </div>
             
             <div className="flex flex-wrap gap-4 mt-8">
               <Link to="/la-region/projet-candidature" className="btn btn-primary">
